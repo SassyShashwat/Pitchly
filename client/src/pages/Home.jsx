@@ -3,7 +3,7 @@ import FeaturedStartups from "../components/HomeComps/FeaturedStartups";
 import Categories from "../components/HomeComps/Categories";
 import heroBg from "../assets/heroBg.webp"
 import Stats from "../components/HomeComps/Stats";
-import testimonialBg from "../assets/testimonialBg.png"
+import testimonialBg from "../assets/testimonialBg.optimized.webp"
 import FAQ from "../components/HomeComps/FAQ";
 import Carousel from "../components/HomeComps/Carousel";
 const Home = () => {

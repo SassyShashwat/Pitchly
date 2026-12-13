@@ -1,8 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { motion, useMotionValue, useTransform } from 'framer-motion'; 
+import { motion, useMotionValue, useTransform } from 'motion/react'
 import { FiCode, FiHeart, FiMessageSquare, FiStar, FiUserCheck } from '../SolarIcons.jsx';
-import testimonialBg from "../../assets/testimonialBg.png"
-import { style } from 'motion/react-client';
 const Items = [
   {
     title: 'Sarah Johnson',

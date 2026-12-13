@@ -1,8 +1,8 @@
 import { motion } from "motion/react";
 import { useNavigate } from "react-router";
-import { MdArrowBack, MdSearchOff } from "../components/SolarIcons.jsx";
+import { MdArrowBack } from "../components/SolarIcons.jsx";
 import Button from "../components/Button";
-import NotFound404 from "../assets/404.png"
+import NotFound404 from "../assets/404.optimized.webp"
 const NotFound = () => {
   const navigate = useNavigate();
   return (

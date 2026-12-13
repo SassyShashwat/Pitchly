@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import Button from "../Button";
-import featureHeroBg from "../../assets/featureHeroBg.webp"
+import featureHeroBg from "../../assets/featureHeroBg.optimized.webp"
 import { useNavigate } from "react-router";
 const FeatureHero = () => {
   const navigate = useNavigate()

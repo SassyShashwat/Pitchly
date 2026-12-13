@@ -1,5 +1,3 @@
-import { motion } from "motion/react";
-import { MdEco as GreenTechIcon } from "../SolarIcons.jsx"
 import { FaMicroscope as BioTechIcon } from "../SolarIcons.jsx";
 import { FaPeopleGroup as SocialIcon} from "../SolarIcons.jsx";
 import { TbHealthRecognition as HealthTechIcon } from "../SolarIcons.jsx";
@@ -7,7 +5,7 @@ import { HiOutlineCpuChip as TechnologyIcon } from "../SolarIcons.jsx";
 import { GiReceiveMoney as FinTechIcon } from "../SolarIcons.jsx";
 
 
-import {MdGroups, MdShoppingCart, MdPayments, MdMonitorHeart, MdCloud, MdBiotech, MdSchool } from "../SolarIcons.jsx"
+import { MdShoppingCart, MdCloud, MdSchool } from "../SolarIcons.jsx"
 const plainTone = {
     card: "bg-surface border-outline-variant",
     icon: "bg-primary/10 text-primary",
@@ -17,21 +15,21 @@ const plainTone = {
 }
 
 const primaryTone = {
-    card: "bg-[url(./assets/techBg.jpg)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
+    card: "bg-[url(./assets/techBg.optimized.webp)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
     icon: "bg-white/15 text-on-primary",
     title: "text-on-primary",
     desc: "text-on-primary/70",
     tag: "bg-white/15 text-on-primary",
 }
 const secondaryTone = {
-    card: "bg-[url(./assets/HealthBg.png)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
+    card: "bg-[url(./assets/HealthBg.optimized.webp)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
     icon: "bg-white/15 text-on-primary",
     title: "text-on-primary",
     desc: "text-on-primary/70",
     tag: "bg-white/15 text-on-primary",
 }
 const tertiaryTone = {
-    card: "bg-[url(./assets/EduBg.png)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
+    card: "bg-[url(./assets/EduBg.optimized.webp)] bg-center bg-cover bg-norepeat bg-black/50 bg-blend-overlay",
     icon: "bg-white/15 text-on-primary",
     title: "text-on-primary",
     desc: "text-on-primary/70",

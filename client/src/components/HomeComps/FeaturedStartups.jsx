@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom"
 import { MdArrowForward } from "../SolarIcons.jsx";
-import featuredBg from "../../assets/hero_bg2.png"
+import featuredBg from "../../assets/hero_bg2.optimized.webp"
 
 export default function FeaturedStartups() {
     return (

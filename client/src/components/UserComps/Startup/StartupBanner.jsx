@@ -15,7 +15,7 @@ const StartupBanner = ({ startup, onEdit }) => {
     return (
         <div>
             <div
-                className="relative h-80 rounded-t-xl overflow-hidden bg-[url('./assets/banner.png')] bg-center bg-cover"
+                className="relative h-80 rounded-t-xl overflow-hidden bg-[url('./assets/banner.optimized.webp')] bg-center bg-cover"
                 style={banner ? { backgroundImage: `url("${banner}")` } : undefined}
             >
                 {onEdit && (

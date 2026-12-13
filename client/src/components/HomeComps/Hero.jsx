@@ -3,7 +3,6 @@ import { MdRocketLaunch } from "../SolarIcons.jsx";
 import Button from "./Button";
 import chartImg from "../../assets/chart.png"
 import { useNavigate } from "react-router";
-import heroBg from "../../assets/heroBg.webp"
 
 
 const heroStats = [

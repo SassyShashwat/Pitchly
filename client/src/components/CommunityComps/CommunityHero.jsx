@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import communityHeroBg from "../../assets/communityHeroBg.webp"
+import communityHeroBg from "../../assets/communityHeroBg.optimized.webp"
 const CommunityHero = () => {
   return (
     <section className="h-screen center px-margin_mobile md:px-margin_desktop bg-cover bg-no-repeat bg-bottom" style={{backgroundImage : `url(${communityHeroBg})`}}>
