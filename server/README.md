@@ -1,5 +1,17 @@
 # Server setup
 
+## Vercel deployment
+
+Set the Vercel project root directory to `server`. Configure `MONGO_URI` and
+`CLIENT_URL` in the server project's environment variables; `CLIENT_URL` should
+include the deployed client origin (for example, `https://pitchly-taupe.vercel.app`).
+Set the client's `VITE_API_URL` to the server URL with `/api` (for example,
+`https://pitchly-server.vercel.app/api`). The client also appends `/api` when the
+configured URL omits it.
+
+Uploads continue to use Multer disk storage. On Vercel they are written to `/tmp`,
+which is temporary and not suitable for permanent image storage.
+
 ## Initial admin account
 
 Set `ADMIN_SETUP_TOKEN` in the server environment to a random secret of at least 32 bytes before starting the server. For example, generate one with `openssl rand -hex 32`; do not commit the value.

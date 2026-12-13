@@ -1,9 +1,13 @@
 import multer from "multer"
 import fs from "fs"
 import crypto from "crypto"
+import os from "node:os"
+import path from "node:path"
 import { fileURLToPath } from "url"
 
-const uploadDir = fileURLToPath(new URL("../uploads", import.meta.url))
+const uploadDir = process.env.VERCEL
+    ? path.join(os.tmpdir(), "pitchly-uploads")
+    : fileURLToPath(new URL("../uploads", import.meta.url))
 fs.mkdirSync(uploadDir, { recursive: true })
 
 const extensions = {

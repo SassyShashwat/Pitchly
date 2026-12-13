@@ -24,17 +24,28 @@ import statsRoute from "./routes/statsRoute.js"
 import bookmarkRoute from "./routes/bookmarkRoute.js"
 
 dotenv.config({ path: path.resolve(path.dirname(fileURLToPath(import.meta.url)), ".env") })
-db()
 
 const app = express()
 
 app.use(cors({
-    origin: [process.env.CLIENT_URL],
+    origin: [
+        ...(process.env.CLIENT_URL ?? "").split(",").map((origin) => origin.trim().replace(/\/+$/, "")),
+        "https://pitchly-taupe.vercel.app",
+    ].filter(Boolean),
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
     credentials: true,
 }))
 app.use(helmet({ crossOriginResourcePolicy: { policy: "cross-origin" } }))
+
+app.use(async (req, res, next) => {
+    try {
+        await db()
+        next()
+    } catch (err) {
+        next(err)
+    }
+})
 
 app.use(express.json())
 
@@ -56,6 +67,10 @@ app.use(notFound)
 app.use(errHandlerMiddleware)
 
 
-app.listen(3000, () => {
-    console.log(`Server is running on http://localhost:3000`);
-})
+if (!process.env.VERCEL) {
+    app.listen(3000, () => {
+        console.log("Server is running on http://localhost:3000")
+    })
+}
+
+export default app

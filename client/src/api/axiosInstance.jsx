@@ -1,8 +1,11 @@
 import axios from "axios";
 import { clearAuthSession, getStoredToken } from "../utils/authStorage"
 
+const configuredApiUrl = (import.meta.env.VITE_API_URL ?? "http://localhost:3000/api").replace(/\/+$/, "")
+const apiBaseUrl = /\/api$/i.test(configuredApiUrl) ? configuredApiUrl : `${configuredApiUrl}/api`
+
 const axiosInstance = axios.create({
-    baseURL: import.meta.env.VITE_API_URL
+    baseURL: apiBaseUrl
 })
 
 axiosInstance.interceptors.request.use((config) => {
